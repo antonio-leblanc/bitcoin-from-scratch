@@ -1,0 +1,19 @@
+[project]
+name = "bitcoin-from-scratch"
+version = "0.1.0"
+description = "Learning how Bitcoin works by building a tiny version of it, one concept at a time."
+readme = "README.md"
+authors = [
+    { name = "Antonio Leblanc" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
